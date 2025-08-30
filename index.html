@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="icon" type="image/png" href="https://scontent-maa3-2.xx.fbcdn.net/v/t39.30808-6/302707272_452830120228466_8409055145093372671_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=UKQtO6DMsOQQ7kNvwG69eq5&_nc_oc=AdkYhaG-dU-cjaJSULIcbN0E5EcMpfLpMyJYwCDHZBDwwi_qEZCcQim4bpLHowSiOqw&_nc_zt=23&_nc_ht=scontent-maa3-2.xx&_nc_gid=vMsQC8J5UMvfWl0nVvAHqw&oh=00_AfXcCwpwGr7OaJWLKU4nhMtgvdRUi59efYMZd6iL1ABjaA&oe=68A40D55">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Dosis:wght@200..800&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    *{
+         font-family: "Lora", serif;
+    }
+    .gold-white-shadow {
+      text-shadow: 
+        2px 2px 9px gold;
+    }
+    h1{
+        text-shadow: 
+        4px 4px 8px rgb(201, 178, 61);
+    }
+    
+</style>
+</head>
+<body>
+    
+
+<nav class="bg-white border-gray-200 dark:bg-gray-900" style="background-color: rgb(54, 9, 54);">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="https://scontent-maa3-2.xx.fbcdn.net/v/t39.30808-6/302707272_452830120228466_8409055145093372671_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=UKQtO6DMsOQQ7kNvwG69eq5&_nc_oc=AdkYhaG-dU-cjaJSULIcbN0E5EcMpfLpMyJYwCDHZBDwwi_qEZCcQim4bpLHowSiOqw&_nc_zt=23&_nc_ht=scontent-maa3-2.xx&_nc_gid=vMsQC8J5UMvfWl0nVvAHqw&oh=00_AfXcCwpwGr7OaJWLKU4nhMtgvdRUi59efYMZd6iL1ABjaA&oe=68A40D55" class="h-15" alt="Flowbite Logo" />
+        <span class="self-center text-2xl font-semibold whitespace-nowrap text-yellow-600">EVENTO</span>
+    </a>
+    
+    <div  class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul style="background-color: rgb(54, 9, 54);" class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+        <li>
+          <a href="./index.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">HOME</a>
+        </li>
+        <li>
+          <a href="./links/about.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">ABOUT US</a>
+        </li>
+        <li>
+          <a href="./links/services.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">SERVICES</a>
+        </li>
+        <li>
+          <a href="./links/gallery.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">GALLERY</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">CLIENT TESTIMONIALS</a>
+        </li>
+        <li>
+          <a href="./links/contact.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 text-yellow-600 md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">CONTACT US</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="relative mx-auto group overflow-hidden rounded-lg shadow-lg">
+
+    <img class="transition duration-500 ease-in-out group-hover:blur-sm" src="https://media.licdn.com/dms/image/v2/C5612AQENS3Enlo-Yhw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1520178378202?e=2147483647&v=beta&t=bbNFnux0OP0AgrlfM5gn8T3d-wTzydpNG7gC1mUahIQ" style="width: 100%; height: 800px;">
+    <div style="font-weight:900px;" class="absolute inset-0 flex flex-col items-center justify-center text-black text-3xl font-bold opacity-0 transition duration-500 ease-in-out group-hover:opacity-100 space-y-2">
+    EVENTO
+    <p class="text-lg">TURNING THE MOMENT INTO MEMORIES</p>
+    </div>
+
+ </div>
+ <section style="background-image: url(https://img.freepik.com/premium-photo/fluid-organic-white-color-abstract-background-unique-designs_851755-381525.jpg);">
+ <h1 class="pt-10 text-3xl text-center pb-10 font-semibold text-gray-800">Our Services</h1>
+ <hr>
+ <div class=" flex items-center justify-center min-h-screen " id="service">
+    
+ <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl w-full p-6 mt-10 ">
+
+  
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://www.keralatourism.org/images/newsbytes/large/shankumugham_in_kerala_s_thiruvananthapuram_forays_into_destination_wedding_club20231212180317_2197_1.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+        <!-- Destination Wedding -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Destination Wedding</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://assets.minted.com/image/upload/v1725782244/Minted_Onsite_Assets/2024/SEO%20Content%20Articles/wedding-planning-checklist-01.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+        <!-- Wedding Planning -->
+        <br>
+        <button type="button" class="text-gray-900 text-3xl hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Wedding Planning</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://www.happywedding.app/blog/wp-content/uploads/2021/08/Choose-The-Best-Wedding-Venues.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+       <!-- Venue Selection -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600"> Venue Selection</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://wevaphotography.com/wp-content/uploads/2021/12/simple-pre-wedding-photoshoot-Haldi.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+       <!-- Pre Wedding Rituals -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600"> Pre Wedding Rituals</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://blog.djriz.com/hubfs/sarita%20sovik%20reception%20mnm.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Wedding Entertainment -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600"> Wedding Entertainment</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://i.pinimg.com/736x/4e/7b/b5/4e7bb5c5f367e78070798924a5ae2b59.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Wedding Decor -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600"> Wedding Decor</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://i.pinimg.com/736x/29/e8/0b/29e80b9dd4346cf3abb59a722baca8a3.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Bride Groom Entry -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Bride Groom Entry</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://images.squarespace-cdn.com/content/v1/63cae41a333ef829d79269a0/b211353c-cc8a-448f-a2ff-698983c17d39/Cateringwedding.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Catering -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Catering</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://www.weddingsutra.com/images/Vendor_Images/Hospitality/festal-events-hospitality/festal-events-h-05.JPEG"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Hospitality -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Hospitality</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://www.brides.com/thmb/Lp6U1oZqIOw6VLMfDgp25YhLw5g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/wedding-invitation-wording-recirc-steph-sorenson-12-11-e5fd756fdc894006aa534ca709cf0a91.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Wedding Invitation Card -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Wedding Invitation Card</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://todaysbride.com/wp-content/uploads/2017/07/teale-rgb.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Wedding Photography Videography -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Wedding Photography Videography</p>
+  </div>
+  <div class="relative group overflow-hidden rounded-lg shadow-lg text-justify p-2">
+    <img src="https://www.shaadibaraati.com/blog-image/9c367e929da9b59a8ac8a71ca710d94f.jpg"
+         alt="Image 1"
+         class="w-full h-64 object-cover transition duration-500 ease-in-out group-hover:blur-sm">
+    <div class="absolute inset-0 flex items-center justify-center opacity-0 transition duration-500 ease-in-out group-hover:opacity-100">
+      <!-- <span class="text-gray-800 text-2xl font-bold px-6 py-3 text-center"> -->
+      <!-- Makeup Artist -->
+        <!-- <br> -->
+        <button type="button" class="text-gray-900 text-3xl bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white  dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700">VIEW</button>
+      <!-- </span> -->
+      
+    </div>
+    <p class="text-center text-xl text-yellow-600">Makeup Artist</p>
+  </div>
+
+</div>
+</section>
+<hr>
+<div class="relative w-full pt-30" style="background-image: url(https://img.freepik.com/premium-photo/fluid-organic-white-color-abstract-background-unique-designs_851755-381525.jpg);">
+    <img src="./images/diamond-wedding-rings-0-100-ct-yasmine-diamonds-3-mm-118165v6xor.jpg"
+         alt="Full Width Image"
+         class="w-full h-96 object-cover">
+
+    
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
+      <h1 class="text-4xl font-bold mb-4 drop-shadow-lg gold-white-shadow">About Evento The Wedding Professional Service</h1>
+      <p>The Emotion counts as it is related the Bride and Groom’s childhood Dream and we value it.</p>
+      <a href="./links/about.html"><button class="  text-blue font-semibold py-2 px-6 rounded-lg shadow-lg mt-5 text-lg" >
+        Read More
+      </button></a>
+    </div>
+  </div>
+  <div style="background-image: url(https://img.freepik.com/premium-photo/fluid-organic-white-color-abstract-background-unique-designs_851755-381525.jpg);">
+   <h1 class="pt-10 text-3xl text-center pb-10 font-semibold text-gray-800">Project Gallery</h1>
+   <hr>
+   <div class=" text-center pb-10">
+        <div class="flex items-center justify-center ">
+
+            <img class="h-70 max-w-md rounded-lg mt-10  mr-10"
+                src="https://www.getyourvenue.com/uploads/allied-service/54/service-main1.jpg" alt="image description">
+           
+            <img class="h-70 max-w-md rounded-lg mt-10 mr-10 "
+                src="https://i.pinimg.com/736x/9e/96/37/9e9637ac99542b8613925fd7b87ca52b.jpg" alt="image description">
+                 <img class="h-70 max-w-md rounded-lg mt-10"
+                src="https://www.weddingsutra.com/images/Vendor_Images/Wedding_Planners/aakar-events/aakar-events-01.jpg" alt="image description">
+        </div>
+       <a href="./links/gallery.html"> <button class="  text-black font-semibold py-2 px-6 rounded-lg  mt-5 text-lg">
+            Show More<i class="fa-solid fa-angle-right" style="color: #000205;"></i>
+        </button></a>
+        <hr>
+    </div>
+    </div>
+    <footer class="bg-white shadow-sm dark:bg-gray-900 " style="background-color: rgb(54, 9, 54);">
+    <div class="pt-10">
+        <div class="sm:flex items-center justify-center ">
+            <a href="" class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse">
+                <img src="https://scontent-maa3-2.xx.fbcdn.net/v/t39.30808-6/302707272_452830120228466_8409055145093372671_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=UKQtO6DMsOQQ7kNvwG69eq5&_nc_oc=AdkYhaG-dU-cjaJSULIcbN0E5EcMpfLpMyJYwCDHZBDwwi_qEZCcQim4bpLHowSiOqw&_nc_zt=23&_nc_ht=scontent-maa3-2.xx&_nc_gid=vMsQC8J5UMvfWl0nVvAHqw&oh=00_AfXcCwpwGr7OaJWLKU4nhMtgvdRUi59efYMZd6iL1ABjaA&oe=68A40D55" class="h-20" alt="Flowbite Logo" />
+                <!-- <span class="self-center text-yellow-600 text-2xl font-semibold whitespace-nowrap dark:text-white">EVENTO</span> -->
+            </a>
+             </div>
+            <ul class="mt-10 flex flex-wrap justify-center mb-6 text-sm font-medium text-gray-500 sm:mb-0 dark:text-gray-400">
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-2" style="width: 50px; height: 50px;"><i style="width: 50px; height: 50px;" class="fa-brands fa-facebook-f"></i></a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-2" style="width: 50px; height: 50px;"><i style="width: 50px; height: 50px;" class="fa-brands fa-instagram"></i></a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-2" style="width: 50px; height: 50px;"><i style="width: 50px; height: 50px;" class="fa-brands fa-whatsapp"></i></a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline" style="width: 50px; height: 50px;"><i class="fa-brands fa-twitter"></i></a>
+                </li>
+            </ul>
+       
+        <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8" />
+        <span class="block text-sm text-gray-500 sm:text-center dark:text-gray-400">© 2023 <a href="https://flowbite.com/" class="hover:underline">. All Rights Reserved.</a>@Evento</span>
+    </div>
+</footer>
+    
+</body>
+</html>
